@@ -4,7 +4,7 @@ int calculate_bonus(int years, int score) {
     int bonus = 0;
     if (years >= 10) {
 
-        if (score > 700) {
+        if (score > 600) {
             bonus = 5000;
         } else {
             bonus = 3000;
@@ -16,7 +16,7 @@ int calculate_bonus(int years, int score) {
             bonus = 1000;
         }
     } else {
-        if (score > 200) {
+        if (score > 100) {
             bonus = 500;
         } else {
             bonus = 0;
