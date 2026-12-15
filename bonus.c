@@ -26,7 +26,7 @@ int calculate_bonus(int years, int score) {
 }
 
 int get_grade(int score) {
-    if (score < 200 || score > 400) {
+    if (score < 100 || score > 300) {
         return -1;
     }
     switch (score / 10) {
